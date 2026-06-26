@@ -1,0 +1,16 @@
+# === Compiled Machine Code Binary Overrides ===
+*.exe
+*.out
+*.o
+*.obj
+
+# === XAMPP Server / Environmental States ===
+.htaccess
+php_errors.log
+.DS_Store
+Thumbs.db
+
+# === Development Tracking Logs ===
+.vscode/
+.idea/
+*.log
